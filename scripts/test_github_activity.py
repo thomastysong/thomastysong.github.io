@@ -32,7 +32,6 @@ def fake(path, params=None, body=None, tries=3):
             return {"type": kind, "repo": {"name": repo}, "created_at": date + "T09:00:00Z", "payload": payload}
         return [ev("PushEvent", "u/a", "2025-04-02"), ev("PushEvent", "u/a", "2025-04-02"),
                 ev("PushEvent", "u/b", "2025-03-01"), ev("WatchEvent", "x/y", "2025-04-03"),
-                ev("CreateEvent", "u/a", "2025-04-01", ref_type="repository"),
                 ev("CreateEvent", "u/a", "2025-04-01", ref_type="branch")]
     if path.startswith("/users/"):
         return [repo("a"), repo("secret", private=True), repo("forked", fork=True)]
@@ -49,8 +48,8 @@ class Collect(unittest.TestCase):
         self.assertEqual(data["commits"][0]["message"], "one")
         self.assertEqual(data["contributions"], 3)
         self.assertEqual([(i["date"], i["text"]) for i in data["latest"]],
-                         [("2025-04-02", "Pushed to a"), ("2025-04-01", "Started a"),
-                          ("2025-03-01", "one"), ("2025-01-02", "one")])
+                         [("2025-04-02", "Pushed to a"), ("2025-03-01", "one"),
+                          ("2025-01-02", "one"), ("2025-01-01", "Started a")])
         self.assertNotIn("secret", json.dumps(data))
 
     def test_shared_commit_goes_to_the_older_repo(self):

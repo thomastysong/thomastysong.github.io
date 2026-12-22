@@ -114,8 +114,6 @@ def events(user):
         if kind == "PushEvent":
             text = f"Pushed to {short}"
             url += "/commits"
-        elif kind == "CreateEvent" and p.get("ref_type") == "repository":
-            text = f"Started {short}"
         elif kind == "PublicEvent":
             text = f"Made {short} public"
         elif kind == "ReleaseEvent" and p.get("action") == "published":
@@ -131,6 +129,12 @@ def events(user):
         if text:
             out.append({"date": e["created_at"][:10], "repo": repo, "text": clean(text), "url": url})
     return out
+
+
+def started(all_repos):
+    """New repositories. The events feed misses some of these, so use the creation dates."""
+    return [{"date": r["created"], "repo": r["full_name"], "text": f"Started {r['full_name'].split('/')[-1]}",
+             "url": "https://github.com/" + r["full_name"]} for r in all_repos]
 
 
 def unmangle(text):
@@ -193,7 +197,7 @@ def collect(users):
     return {
         "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"),
         "contributions": contributions(users[0]),
-        "latest": latest(all_commits, all_events),
+        "latest": latest(all_commits, all_events + started(all_repos)),
         "commits": all_commits,
     }
 

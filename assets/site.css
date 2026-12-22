@@ -243,3 +243,4 @@ th:last-child,td:last-child{text-align:right;padding-right:0}
 .activity:has(.chart:empty) .act-sky{padding-bottom:3rem}
 
 @media print{.prose pre,.why,.earth,.earth .soft{color:var(--ink);background:none}}
+.repos+.soft{margin-top:1.2rem}
