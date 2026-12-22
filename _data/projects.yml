@@ -1,0 +1,38 @@
+# Shown on the home page in this order; the first one gets the big bell.
+# A project links to its repo, or to "page" if it has one.
+- name: hawkbell
+  repo: thomastysong/hawkbell
+  topic: ai-agents
+  language: Go
+  blurb: Watches the AI coding agents on your machines, ships what it finds through Fluent Bit and shows up in Fleet. Early days, no release yet.
+- name: PsPatchMyPC
+  repo: thomastysong/PsPatchMyPC
+  topic: endpoints
+  language: PowerShell
+  blurb: App patching with winget. People can put it off a few times, and then it stops being so polite.
+- name: PSDriverManagement
+  repo: thomastysong/PSDriverManagement
+  topic: endpoints
+  language: PowerShell
+  blurb: Driver updates for Dell and Lenovo machines, so nobody has to visit a support page.
+- name: IntuneToFleetMDM
+  repo: thomastysong/IntuneToFleetMDM
+  topic: endpoints
+  language: PowerShell
+  blurb: Moves a Windows machine from Intune to Fleet. Checks everything first, because halfway is the worst place to stop.
+- name: IntuneBackupRestore
+  repo: thomastysong/IntuneBackupRestore
+  topic: endpoints
+  language: PowerShell
+  blurb: Backs up your Intune configuration and keeps the history, for the day somebody asks what changed.
+- name: mTLS proxy guide
+  repo: thomastysong/mtls-proxy-architecture-guide
+  topic: secrets
+  language: Write-up
+  blurb: Putting Ghostunnel in front of apps that only speak plain HTTP, across a fleet of Macs and Windows machines.
+- name: Crypter
+  repo: ten16thomasg/crypter
+  page: /crypter/
+  topic: secrets
+  language: Go
+  blurb: From 2022. Rotates local admin passwords on Windows and sends them to a Crypt server.

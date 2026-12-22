@@ -1,0 +1,40 @@
+title: Thomas
+tagline: Endpoints, automation and AI agent security
+description: "I get software, patches and secrets onto Windows, Mac and Linux machines, ideally without anybody noticing. Lately that also means keeping an eye on the AI agents running on them."
+url: "https://thomastysong.github.io"
+baseurl: ""
+repository: thomastysong/thomastysong.github.io
+lang: en
+timezone: UTC
+strict_front_matter: true # a broken header stops the build instead of publishing an untitled post
+
+author:
+  name: Thomas
+github_username: thomastysong
+linkedin_url: "https://www.linkedin.com/in/tomslmgtfy/"
+
+permalink: /blog/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, image: /assets/og.png }
+  - scope: { path: "", type: pages }
+    values: { layout: page, image: /assets/og.png }
+
+exclude:
+  - README.md
+  - LICENSE
+  - scripts
+  - vendor
+  - Gemfile
+  - Gemfile.lock

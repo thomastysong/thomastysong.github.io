@@ -1,0 +1,112 @@
+---
+layout: default
+body_class: home
+redirect_from: /about/
+image: /assets/og.png
+---
+{%- assign activity = site.data.activity -%}
+{%- assign commits = activity.commits -%}
+{%- assign by_repo = commits | group_by: "repo" | sort: "size" | reverse -%}
+{%- assign by_month = commits | group_by_exp: "c", "c.date | slice: 0, 7" -%}
+{%- assign by_year = commits | group_by_exp: "c", "c.date | slice: 0, 4" | reverse -%}
+{%- assign lead = site.data.projects | first -%}
+<header class="hero">
+{% include nav.html %}
+<div class="hello wrap">
+<h1>Hi, I'm Thomas.</h1>
+<p>I get software, patches and secrets onto Windows, Mac and Linux machines, ideally without anybody noticing. Ten-plus years in, still learning. Lately that also means keeping an eye on the AI agents running on those machines.</p>
+<ul class="links">
+{% include links.html %}</ul>
+</div>
+{% include art/hero.svg %}
+</header>
+<div class="why"><div class="wrap"><p>Falconers tie a small bell to a hawk so they can tell where it's got to. <a href="#projects">hawkbell</a> does the same job for AI coding agents.</p></div></div>
+
+<main id="main">
+<section class="wrap" id="blog">
+<div class="pair">
+<h2>Blog</h2>
+<div>
+{% assign newest = site.posts | first %}<article class="post-lead">
+<h3><a href="{{ newest.url | relative_url }}">{{ newest.title | escape }}</a></h3>
+<p>{{ newest.description | escape }}</p>
+<p class="soft"><time datetime="{{ newest.date | date: '%Y-%m-%d' }}">{{ newest.date | date: '%B %-d, %Y' }}</time></p>
+</article>
+{% if site.posts.size > 1 %}<ul class="older">
+{% for post in site.posts offset: 1 limit: 5 %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><span class="soft">{{ post.date | date: '%B %-d, %Y' }}</span></li>
+{% endfor %}</ul>{% endif %}
+<p class="more"><a class="go" href="{{ '/blog/' | relative_url }}">All posts</a></p>
+</div>
+</div>
+<div class="pair topics" id="topics">
+<h2>Technical topics</h2>
+<dl>
+{% for topic in site.data.topics %}<div><dt>{{ topic.name }}</dt><dd>{{ topic.blurb }}
+<ul class="has">{% for post in site.posts %}{% if post.topics contains topic.id %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endif %}{% endfor %}{% for p in site.data.projects %}{% if p.topic == topic.id %}{% capture gh %}https://github.com/{{ p.repo }}{% endcapture %}<li><a href="{% if p.page %}{{ p.page | relative_url }}{% else %}{{ gh }}{% endif %}">{{ p.name }}</a></li>{% endif %}{% endfor %}</ul></dd></div>
+{% endfor %}</dl>
+</div>
+</section>
+
+<section class="wrap projects" id="projects">
+<div class="bell-row">
+{% include art/bigbell.svg %}
+<div>
+<h2>Projects</h2>
+<h3>{{ lead.name }}</h3>
+<p>{{ lead.blurb }}</p>
+<p><a class="go" href="{% if lead.page %}{{ lead.page | relative_url }}">More about {{ lead.name }}{% else %}https://github.com/{{ lead.repo }}">{{ lead.name }} on GitHub{% endif %}</a></p>
+</div>
+</div>
+<ul class="shelf">
+{% for p in site.data.projects offset: 1 %}{% capture gh %}https://github.com/{{ p.repo }}{% endcapture %}<li><h3><a href="{% if p.page %}{{ p.page | relative_url }}{% else %}{{ gh }}{% endif %}">{{ p.name }}</a></h3><p>{{ p.blurb }}</p><p class="soft">{{ p.language }}</p></li>
+{% endfor %}</ul>
+<p class="tools soft">Works with Go, PowerShell, Python, Ruby, Chef, Puppet, Docker, Fleet, osquery and Intune.</p>
+</section>
+
+<section class="activity" id="activity" aria-labelledby="act-h">
+<div class="act-sky">
+<div class="act-head wrap">
+<h2 id="act-h">GitHub activity</h2>
+<p>{{ commits.size }} commits since {{ commits.last.date | date: '%B %Y' }}, across {{ by_repo.size }} repos and two accounts, counting my old one. That's only the public ones GitHub can match to me, so don't read too much into the flat parts. <span class="pic">Each light is <span id="unit">one commit</span>, and the hills rise where they bunch up.</span></p>
+</div>
+<div class="chart" id="chart" tabindex="0" role="application" aria-label="Commits through the year, one range of hills per year: {% for y in by_year %}{{ y.items.size }} in {{ y.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}. Use the left and right arrow keys to step through commits." aria-describedby="readout"></div>
+</div>
+<div class="earth">
+<div class="wrap">
+<div class="readout pic">{% include art/bell.svg %}<p id="readout" aria-live="polite">The bell is on the latest commit. Pick any light to see that one, or use the arrow keys.</p></div>
+<div class="cols">
+<div>
+<h3>Latest</h3>
+<ul class="feed">
+{% for item in activity.latest %}<li><a href="{{ item.url | escape }}">{{ item.text | escape }}</a><span class="soft">{{ item.repo | split: '/' | last }}, <time datetime="{{ item.date }}">{{ item.date | date: '%B %-d, %Y' }}</time></span></li>
+{% endfor %}</ul>
+</div>
+<div>
+<h3>By repo</h3>
+{% assign biggest = by_repo.first.items.size | minus: 1 %}{% assign per = biggest | divided_by: 45 | plus: 1 %}{% assign round = per | minus: 1 %}{% assign rest = 0 %}<ul class="repos">
+{% for r in by_repo %}{% assign n = r.items.size %}{% if forloop.index <= 7 %}<li><a href="https://github.com/{{ r.name }}">{{ r.name | split: '/' | last }}</a><span class="n">{{ n }}</span><span class="lamps" style="--n:{{ n | plus: round | divided_by: per }}"></span></li>
+{% else %}{% assign rest = rest | plus: n %}{% endif %}{% endfor %}{% if rest > 0 %}<li><span>{{ by_repo.size | minus: 7 }} more</span><span class="n">{{ rest }}</span><span class="lamps" style="--n:{{ rest | plus: round | divided_by: per }}"></span></li>
+{% endif %}</ul>
+{% if activity.contributions %}<p class="soft">GitHub's own count, which includes issues, reviews and pull requests, is {{ activity.contributions }} contributions in the last year.</p>{% endif %}
+</div>
+</div>
+<details>
+<summary>The same numbers as tables</summary>
+<div class="tables">
+<table><caption>Public commits by month</caption><thead><tr><th scope="col">Month</th><th scope="col">Commits</th></tr></thead><tbody>
+{% for m in by_month %}<tr><td>{{ m.name | append: '-01' | date: '%B %Y' }}</td><td>{{ m.items.size }}</td></tr>
+{% endfor %}</tbody></table>
+<table><caption>Public commits by repo</caption><thead><tr><th scope="col">Repo</th><th scope="col">Commits</th></tr></thead><tbody>
+{% for r in by_repo %}<tr><td>{{ r.name }}</td><td>{{ r.items.size }}</td></tr>
+{% endfor %}</tbody></table>
+</div>
+<p class="soft">Months that aren't listed had none that GitHub could match to me, because it skips commits made with an email it doesn't know. <span class="pic">In the picture, lights sit near their date rather than exactly on it, so they don't cover each other.</span></p>
+</details>
+<p class="soft fresh">Collected from GitHub once a day. Last change picked up on {{ activity.generated | date: '%B %-d, %Y' }}.</p>
+</div>
+</div>
+</section>
+</main>
+{% include foot.html %}
+<script type="application/json" id="activity-data">{"generated":{{ activity.generated | jsonify }},"commits":{{ commits | jsonify | replace: '<', '\u003c' }}}</script>
+<script src="{{ '/assets/activity.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

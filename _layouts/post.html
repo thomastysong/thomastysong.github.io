@@ -1,0 +1,25 @@
+---
+layout: default
+body_class: post
+---
+{%- assign parts = content | split: '<h2 id="' -%}
+{%- assign words = content | strip_html | number_of_words -%}
+<header class="hero">
+{% include nav.html %}
+<div class="hello wrap">
+<h1{% if page.title.size > 56 %} class="long"{% endif %}>{{ page.title | escape }}</h1>
+<p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>, about {{ words | divided_by: 230.0 | round | at_least: 1 }} min to read</p>
+</div>
+{% include art/soar.svg %}
+</header>
+<main id="main" class="wrap article">
+{% if parts.size > 3 %}<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">In this post</h2><ul>
+{% for part in parts offset: 1 %}{% assign id = part | split: '"' | first %}{% assign skip = id | append: '">' %}<li><a href="#{{ id }}">{{ part | remove_first: skip | split: '</h2>' | first | strip_html }}</a></li>
+{% endfor %}</ul></nav>{% else %}<div></div>{% endif %}
+<article class="prose">
+{{ content | replace: '<pre class="highlight">', '<pre class="highlight" tabindex="0">' }}
+</article>
+</main>
+<div class="next wrap"><p><a class="go" href="{{ '/blog/' | relative_url }}">All posts</a></p></div>
+{% include art/edge.svg %}
+{% include foot.html %}

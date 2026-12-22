@@ -1,0 +1,9 @@
+<div class="top wrap">
+<a class="brand" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.github_username }}</a>
+<nav aria-label="Main"><ul>
+<li><a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a></li>
+<li><a href="{{ '/#topics' | relative_url }}">Topics</a></li>
+<li><a href="{{ '/#projects' | relative_url }}">Projects</a></li>
+<li><a href="{{ '/#activity' | relative_url }}">Activity</a></li>
+</ul></nav>
+</div>

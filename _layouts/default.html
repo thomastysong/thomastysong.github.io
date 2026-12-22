@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% seo %}
+<meta name="theme-color" content="#8cc2c9" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0b2327" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/sansita-latin-700-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% feed_meta %}
+</head>
+<body class="{{ page.body_class | default: layout.body_class | default: 'post' }}">
+<a class="skip" href="#main">Skip to the content</a>
+{{ content }}
+</body>
+</html>

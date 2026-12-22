@@ -1,0 +1,15 @@
+---
+title: Blog
+lead: Longer write-ups on the things I work on.
+description: Posts about AI agent security, endpoint management and secrets.
+permalink: /blog/
+bare: true
+redirect_from: /blogs/
+---
+<ul class="posts solo">
+{% for post in site.posts %}<li>
+<h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+<p>{{ post.description | escape }}</p>
+<p class="soft"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%B %-d, %Y' }}</time></p>
+</li>
+{% endfor %}</ul>

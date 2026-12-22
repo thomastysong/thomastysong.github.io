@@ -1,0 +1,46 @@
+name: GitHub activity
+
+# Once a day: collect public GitHub activity, commit it if it changed, and ask
+# GitHub Pages to rebuild. Pages itself publishes from the main branch.
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/activity.yml"]
+
+permissions: {}
+
+concurrency:
+  group: activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -B -m unittest discover scripts
+      - name: Collect
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/github_activity.py thomastysong ten16thomasg
+      - name: Save and rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- _data/activity.json; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub activity" -- _data/activity.json
+          git pull --rebase
+          git push
+          # A push made with the workflow's own token does not start a Pages build.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
