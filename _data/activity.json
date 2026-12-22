@@ -1,12 +1,42 @@
 {
  "generated": "2026-12-22",
- "contributions": null,
+ "contributions": 232,
  "latest": [
+  {
+   "date": "2026-12-22",
+   "repo": "thomastysong/thomastysong.github.io",
+   "text": "Initial commit",
+   "url": "https://github.com/thomastysong/thomastysong.github.io/commit/79f7dc9"
+  },
   {
    "date": "2026-12-14",
    "repo": "thomastysong/strideform-android",
    "text": "Merged a change into strideform-android",
    "url": "https://github.com/thomastysong/strideform-android/commit/88f3884"
+  },
+  {
+   "date": "2026-12-13",
+   "repo": "thomastysong/fleet",
+   "text": "Pushed to fleet",
+   "url": "https://github.com/thomastysong/fleet/commits"
+  },
+  {
+   "date": "2026-12-13",
+   "repo": "thomastysong/strideform-android",
+   "text": "Pushed to strideform-android",
+   "url": "https://github.com/thomastysong/strideform-android/commits"
+  },
+  {
+   "date": "2026-12-11",
+   "repo": "thomastysong/thomastysong",
+   "text": "Pushed to thomastysong",
+   "url": "https://github.com/thomastysong/thomastysong/commits"
+  },
+  {
+   "date": "2026-12-10",
+   "repo": "thomastysong/thomastysong",
+   "text": "Pushed to thomastysong",
+   "url": "https://github.com/thomastysong/thomastysong/commits"
   },
   {
    "date": "2026-02-01",
@@ -19,39 +49,15 @@
    "repo": "thomastysong/PSDriverManagement",
    "text": "v1.5.9: Fix DCU stale XML causing false applicable updates error",
    "url": "https://github.com/thomastysong/PSDriverManagement/commit/b67c64a"
-  },
-  {
-   "date": "2026-01-06",
-   "repo": "thomastysong/PSDriverManagement",
-   "text": "Trim ReleaseNotes for PSGallery 10600 char limit",
-   "url": "https://github.com/thomastysong/PSDriverManagement/commit/989e119"
-  },
-  {
-   "date": "2026-01-06",
-   "repo": "thomastysong/PSDriverManagement",
-   "text": "v1.5.8: Fix PS 5.1 compatibility and enhance Lenovo tooling detection",
-   "url": "https://github.com/thomastysong/PSDriverManagement/commit/09f6f7c"
-  },
-  {
-   "date": "2025-12-26",
-   "repo": "thomastysong/PSDriverManagement",
-   "text": "Fix Intune setup script logging + module detection",
-   "url": "https://github.com/thomastysong/PSDriverManagement/commit/c83c168"
-  },
-  {
-   "date": "2025-12-26",
-   "repo": "thomastysong/PSDriverManagement",
-   "text": "Add Intune setup script w/ JSON diagnostics",
-   "url": "https://github.com/thomastysong/PSDriverManagement/commit/891b35c"
-  },
-  {
-   "date": "2025-12-26",
-   "repo": "thomastysong/PSDriverManagement",
-   "text": "Bump to v1.5.7",
-   "url": "https://github.com/thomastysong/PSDriverManagement/commit/16147fb"
   }
  ],
  "commits": [
+  {
+   "date": "2026-12-22",
+   "repo": "thomastysong/thomastysong.github.io",
+   "sha": "79f7dc9",
+   "message": "Initial commit"
+  },
   {
    "date": "2026-12-14",
    "repo": "thomastysong/strideform-android",
