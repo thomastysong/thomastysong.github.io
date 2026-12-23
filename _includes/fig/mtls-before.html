@@ -1,0 +1,17 @@
+<figure class="fig">
+<div class="pane"><p class="say">Before</p><div class="flow">
+<div class="node">{% include i.html n="pc" %}<div><b>Old app</b>Only speaks HTTP</div></div>
+{% include a.html t="plain HTTP" %}
+<div class="node">{% include i.html n="server" %}<div><b>Server</b>No idea who’s calling</div></div>
+</div></div>
+<div class="pane"><p class="say">After</p><div class="flow boxed">
+<div class="box"><i>Same laptop</i>
+<div class="node">{% include i.html n="pc" %}<div><b>Old app</b>Hasn’t noticed</div></div>
+{% include a.html t="plain HTTP" %}
+<div class="node">{% include i.html n="id" %}<div><b>Ghostunnel</b>Holds the certificate</div></div>
+</div>
+{% include a.html t="mTLS" %}
+<div class="node">{% include i.html n="server" %}<div><b>Server</b>Knows it’s laptop-42</div></div>
+</div></div>
+<figcaption>The app still speaks plain HTTP. It just never leaves the laptop.</figcaption>
+</figure>

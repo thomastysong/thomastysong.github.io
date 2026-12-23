@@ -12,6 +12,7 @@ body_class: post
 </div>
 {% include art/soar.svg %}
 </header>
+{% if content contains 'class="fig"' %}{% include icons.svg %}{% endif %}
 <main id="main" class="wrap article">
 {% if parts.size > 3 %}<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">In this post</h2><ul>
 {% for part in parts offset: 1 %}{% assign id = part | split: '"' | first %}{% assign skip = id | append: '">' %}<li><a href="#{{ id }}">{{ part | remove_first: skip | split: '</h2>' | first | strip_html }}</a></li>

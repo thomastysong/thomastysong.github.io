@@ -1,0 +1,15 @@
+<figure class="fig">
+<div class="pane"><p class="say">Works today</p><div class="flow">
+<div class="node">{% include i.html n="pc" %}<div><b>Crypter client</b>Makes an admin account, gives it a new password</div></div>
+{% include a.html t="the password" %}
+<div class="node">{% include i.html n="vault" %}<div><b>Crypt</b>Locks it away and logs who looks</div></div>
+{% include a.html t="when needed" %}
+<div class="node">{% include i.html n="you" %}<div><b>Somebody in IT</b>Asks for it, with a reason</div></div>
+</div></div>
+<div class="pane"><p class="say">Half built</p><div class="flow">
+<div class="node">{% include i.html n="server" %}<div><b>Crypter API</b>Keeps a list: lock this one, unlock that one</div></div>
+{% include a.html t="the list" c="maybe" %}
+<div class="node maybe">{% include i.html n="pc" %}<div><b>The locker</b>Does what the list says</div></div>
+</div></div>
+<figcaption>The API works. The locker is still a placeholder.</figcaption>
+</figure>

@@ -1,0 +1,12 @@
+<figure class="fig">
+<div class="pane"><div class="flow">
+<div class="node">{% include i.html n="pc" %}<div><b>Laptop asks</b>Jamf or Intune tells it to get a certificate</div></div>
+{% include a.html %}
+<div class="node">{% include i.html n="id" %}<div><b>CA signs</b>The certificate authority says “This is laptop-42.”</div></div>
+{% include a.html %}
+<div class="node">{% include i.html n="vault" %}<div><b>Laptop stores</b>In the system’s own certificate store</div></div>
+{% include a.html %}
+<div class="node">{% include i.html n="loop" %}<div><b>Proxy reloads</b>Every time it’s renewed</div></div>
+</div></div>
+<figcaption>Your device management can do the first three. The last one is on you.</figcaption>
+</figure>

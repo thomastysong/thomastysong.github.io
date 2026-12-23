@@ -14,13 +14,13 @@ image: /assets/og.png
 {% include nav.html %}
 <div class="hello wrap">
 <h1>Hi, I'm Thomas.</h1>
-<p>I get software, patches and secrets onto Windows, Mac and Linux machines, ideally without anybody noticing. Ten-plus years in, still learning. Lately that also means keeping an eye on the AI agents running on those machines.</p>
+<p>I'm a software engineer and architect. I work out how systems should fit together, then I build them: APIs, services and security tools. Ten-plus years in, still learning. Lately I'm working on how to keep an eye on AI agents.</p>
 <ul class="links">
 {% include links.html %}</ul>
 </div>
 {% include art/hero.svg %}
 </header>
-<div class="why"><div class="wrap"><p>Falconers tie a small bell to a hawk so they can tell where it's got to. <a href="#projects">hawkbell</a> does the same job for AI coding agents.</p></div></div>
+<div class="why"><div class="wrap"><p>Falconers tie a small bell to a hawk so they can tell where it went. <a href="#projects">hawkbell</a> does the same job for AI coding agents.</p></div></div>
 
 <main id="main">
 <section class="wrap" id="blog">
@@ -60,7 +60,7 @@ image: /assets/og.png
 <ul class="shelf">
 {% for p in site.data.projects offset: 1 %}{% capture gh %}https://github.com/{{ p.repo }}{% endcapture %}<li><h3><a href="{% if p.page %}{{ p.page | relative_url }}{% else %}{{ gh }}{% endif %}">{{ p.name }}</a></h3><p>{{ p.blurb }}</p><p class="soft">{{ p.language }}</p></li>
 {% endfor %}</ul>
-<p class="tools soft">Works with Go, PowerShell, Python, Ruby, Chef, Puppet, Docker, Fleet, osquery and Intune.</p>
+<p class="tools soft">Works with Go, Python, PowerShell, Ruby, Django, PostgreSQL, Docker, Chef, Puppet, Fleet, osquery and Intune.</p>
 </section>
 
 <section class="activity" id="activity" aria-labelledby="act-h">

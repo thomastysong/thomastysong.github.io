@@ -1,0 +1,13 @@
+<figure class="fig">
+<div class="duo">
+<div class="pane"><p class="say">A port: anybody on the laptop</p><div class="flow">
+<div class="node">{% include i.html n="pc" %}<div><b>Your app</b>“hello laptop-42”</div></div>
+<div class="node">{% include i.html n="you" %}<div><b>Another user</b>“hello laptop-42”</div></div>
+</div></div>
+<div class="pane"><p class="say">A locked socket: only your app’s user</p><div class="flow">
+<div class="node">{% include i.html n="pc" %}<div><b>Your app</b>“hello laptop-42”</div></div>
+<div class="node">{% include i.html n="hand" %}<div><b>Another user</b>“Couldn’t connect”</div></div>
+</div></div>
+</div>
+<figcaption>What each program gets back.</figcaption>
+</figure>

@@ -1,0 +1,12 @@
+<figure class="fig">
+<div class="duo">
+<div class="pane"><p class="say">TLS: one side shows ID</p><div class="flow">
+<div class="node">{% include i.html n="pc" %}<div><b>Laptop</b>“Trust me.”</div></div>
+<div class="node"><span class="held">{% include i.html n="server" %}{% include i.html n="id" %}</span><div><b>Server</b>“Here’s my ID.”</div></div>
+</div></div>
+<div class="pane"><p class="say">mTLS: both do</p><div class="flow">
+<div class="node"><span class="held">{% include i.html n="pc" %}{% include i.html n="id" %}</span><div><b>Laptop</b>“Here’s mine.”</div></div>
+<div class="node"><span class="held">{% include i.html n="server" %}{% include i.html n="id" %}</span><div><b>Server</b>“Here’s mine.”</div></div>
+</div></div>
+</div>
+</figure>

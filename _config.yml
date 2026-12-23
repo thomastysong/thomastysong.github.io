@@ -1,6 +1,6 @@
 title: Thomas
-tagline: Endpoints, automation and AI agent security
-description: "I get software, patches and secrets onto Windows, Mac and Linux machines, ideally without anybody noticing. Lately that also means keeping an eye on the AI agents running on them."
+tagline: Software engineer and architect
+description: "I work out how systems should fit together, then I build them: APIs, services and security tools. Blog, projects and GitHub activity."
 url: "https://thomastysong.github.io"
 baseurl: ""
 repository: thomastysong/thomastysong.github.io
@@ -38,3 +38,7 @@ exclude:
   - vendor
   - Gemfile
   - Gemfile.lock
+
+# The feed carries the opening of each post and a link, because feed readers can't draw the diagrams.
+feed:
+  excerpt_only: true

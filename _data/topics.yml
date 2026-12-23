@@ -1,11 +1,14 @@
 # The technical topics on the home page. A post joins a topic with
 # "topics: [id]" in its front matter; a project with "topic: id" in projects.yml.
+- id: architecture
+  name: Software architecture
+  blurb: How the pieces fit together, and which ones you shouldn't write yourself.
 - id: ai-agents
   name: AI agent security
   blurb: What your coding agent gets up to when you're not looking.
-- id: endpoints
-  name: Endpoint management
-  blurb: Patches, drivers and moving house from Intune to Fleet, on machines people are trying to use.
 - id: secrets
   name: Secrets and identity
-  blurb: Local admin passwords that rotate themselves, and mTLS for apps that have never heard of it.
+  blurb: Admin passwords that change themselves, and laptops that can prove who they are.
+- id: endpoints
+  name: Endpoint management
+  blurb: Patches, drivers and moving from Intune to Fleet, on machines people are trying to use.

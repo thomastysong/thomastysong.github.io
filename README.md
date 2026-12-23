@@ -20,6 +20,19 @@ Then write Markdown. Don't repeat the title. `##` headings become the "In this p
 
 If a code sample contains `{{` or `{%`, put `{% raw %}` on the line before the block and `{% endraw %}` on the line after it. Otherwise Jekyll tries to run it.
 
+## Add a diagram
+
+Diagrams are small HTML files in `_includes/fig/`. Copy one, change the words, and put it in a post on its own line:
+
+```liquid
+{% include fig/adr-jobs.html %}
+```
+
+- `{% include i.html n="server" %}` draws an icon. They're all in `_includes/icons.svg`: pc, agent, you, term, file, key, server, bell, id, vault, phone, book, look, hand, clock, globe, moon, weight, loop, no, yes.
+- `{% include a.html t="label" %}` draws an arrow. Add `c="maybe"` for a dashed one.
+
+They turn vertical on phones by themselves.
+
 ## Add a project or a topic
 
 - Projects are in `_data/projects.yml`. The first one gets the big bell.
@@ -48,4 +61,4 @@ Tests for the script: `python3 -m unittest discover scripts`
 
 ## Fonts
 
-Sansita and Alegreya Sans, both under the SIL Open Font License. The licences are in `assets/fonts/`.
+Sansita and Alegreya Sans, both under the SIL Open Font License. The licenses are in `assets/fonts/`.
