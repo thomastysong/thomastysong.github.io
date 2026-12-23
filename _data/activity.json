@@ -1,12 +1,24 @@
 {
- "generated": "2026-12-22",
- "contributions": 232,
+ "generated": "2026-12-23",
+ "contributions": 247,
  "latest": [
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/strideform-android",
+   "text": "Pushed to strideform-android",
+   "url": "https://github.com/thomastysong/strideform-android/commits"
+  },
   {
    "date": "2026-12-22",
    "repo": "thomastysong/thomastysong.github.io",
    "text": "Initial commit",
    "url": "https://github.com/thomastysong/thomastysong.github.io/commit/79f7dc9"
+  },
+  {
+   "date": "2026-12-22",
+   "repo": "thomastysong/strideform-android",
+   "text": "Merged a change into strideform-android",
+   "url": "https://github.com/thomastysong/strideform-android/commit/bc39c4a"
   },
   {
    "date": "2026-12-22",
@@ -37,18 +49,6 @@
    "repo": "thomastysong/strideform-android",
    "text": "Pushed to strideform-android",
    "url": "https://github.com/thomastysong/strideform-android/commits"
-  },
-  {
-   "date": "2026-12-13",
-   "repo": "thomastysong/strideform-android",
-   "text": "Started strideform-android",
-   "url": "https://github.com/thomastysong/strideform-android"
-  },
-  {
-   "date": "2026-12-11",
-   "repo": "thomastysong/thomastysong",
-   "text": "Pushed to thomastysong",
-   "url": "https://github.com/thomastysong/thomastysong/commits"
   }
  ],
  "commits": [
@@ -57,6 +57,12 @@
    "repo": "thomastysong/thomastysong.github.io",
    "sha": "79f7dc9",
    "message": "Initial commit"
+  },
+  {
+   "date": "2026-12-22",
+   "repo": "thomastysong/strideform-android",
+   "sha": "bc39c4a",
+   "message": "Merge pull request #2 from thomastysong/devin/1797176239-profiles-drive-training-plans"
   },
   {
    "date": "2026-12-14",
