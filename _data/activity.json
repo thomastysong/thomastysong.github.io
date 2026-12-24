@@ -1,57 +1,159 @@
 {
- "generated": "2026-12-23",
- "contributions": 247,
+ "generated": "2026-12-24",
+ "contributions": 265,
  "latest": [
   {
+   "date": "2026-12-24",
+   "repo": "thomastysong/justtalk",
+   "text": "Pushed to justtalk",
+   "url": "https://github.com/thomastysong/justtalk/commits"
+  },
+  {
    "date": "2026-12-23",
-   "repo": "thomastysong/strideform-android",
-   "text": "Pushed to strideform-android",
-   "url": "https://github.com/thomastysong/strideform-android/commits"
+   "repo": "thomastysong/justtalk",
+   "text": "Grant the disposable recognition fixture the microphone permission Android checks for both ends",
+   "url": "https://github.com/thomastysong/justtalk/commit/f0556fa"
   },
   {
-   "date": "2026-12-22",
-   "repo": "thomastysong/thomastysong.github.io",
-   "text": "Initial commit",
-   "url": "https://github.com/thomastysong/thomastysong.github.io/commit/79f7dc9"
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "text": "Attribute the synthetic recognizer session to its authorized Android test caller",
+   "url": "https://github.com/thomastysong/justtalk/commit/d87eeba"
   },
   {
-   "date": "2026-12-22",
-   "repo": "thomastysong/strideform-android",
-   "text": "Merged a change into strideform-android",
-   "url": "https://github.com/thomastysong/strideform-android/commit/bc39c4a"
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "text": "Document the Android design, tested flows, review findings and release criteria",
+   "url": "https://github.com/thomastysong/justtalk/commit/bd1d83c"
   },
   {
-   "date": "2026-12-22",
-   "repo": "thomastysong/thomastysong.github.io",
-   "text": "Started thomastysong.github.io",
-   "url": "https://github.com/thomastysong/thomastysong.github.io"
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "text": "Initialize the Android repository and exclude local signing material",
+   "url": "https://github.com/thomastysong/justtalk/commit/b701753"
   },
   {
-   "date": "2026-12-21",
-   "repo": "thomastysong/hawkbell",
-   "text": "Started hawkbell",
-   "url": "https://github.com/thomastysong/hawkbell"
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "text": "Wire Talk, draft review, samples and searchable history into a verified Android preview",
+   "url": "https://github.com/thomastysong/justtalk/commit/b2d6cdb"
   },
   {
-   "date": "2026-12-14",
-   "repo": "thomastysong/strideform-android",
-   "text": "Merged a change into strideform-android",
-   "url": "https://github.com/thomastysong/strideform-android/commit/88f3884"
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "text": "Check both natural and formal capitalization of numbered lists",
+   "url": "https://github.com/thomastysong/justtalk/commit/9f765eb"
   },
   {
-   "date": "2026-12-13",
-   "repo": "thomastysong/fleet",
-   "text": "Pushed to fleet",
-   "url": "https://github.com/thomastysong/fleet/commits"
-  },
-  {
-   "date": "2026-12-13",
-   "repo": "thomastysong/strideform-android",
-   "text": "Pushed to strideform-android",
-   "url": "https://github.com/thomastysong/strideform-android/commits"
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "text": "Define the Android app, deterministic speech cleanup and single-use input guard",
+   "url": "https://github.com/thomastysong/justtalk/commit/9b3380a"
   }
  ],
  "commits": [
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "f0556fa",
+   "message": "Grant the disposable recognition fixture the microphone permission Android checks for both ends"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "d87eeba",
+   "message": "Attribute the synthetic recognizer session to its authorized Android test caller"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "bd1d83c",
+   "message": "Document the Android design, tested flows, review findings and release criteria"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "b701753",
+   "message": "Initialize the Android repository and exclude local signing material"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "b2d6cdb",
+   "message": "Wire Talk, draft review, samples and searchable history into a verified Android preview"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "9f765eb",
+   "message": "Check both natural and formal capitalization of numbered lists"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "9b3380a",
+   "message": "Define the Android app, deterministic speech cleanup and single-use input guard"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "91e7134",
+   "message": "Support opt-in local spacing at the cursor and verify the original-text toggle before insertion"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "90598d9",
+   "message": "Cover formatting, permissions, focus changes and duplicate insertion in CI"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "8516fa7",
+   "message": "Apply system bar appearance only after the window exists and gate APKs on launch"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "7948627",
+   "message": "Smoke test native screens, Android Keystore round trips and history opt-out in a disposable emulator"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "6a201da",
+   "message": "Add native controls for app profiles, hold delay, bubble styling, custom vocabulary and retention"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "248700d",
+   "message": "Add encrypted local drafts, explicit speech providers and a user-started microphone session"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "1f709f9",
+   "message": "Build a draggable accessibility IME bubble with per-app access, cancel and review"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "18ebaa8",
+   "message": "Exercise the real overlay and input connection against a separate emulator-only editor and fixed speech service"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "0742f29",
+   "message": "Give every input session its own testable guard"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "thomastysong/justtalk",
+   "sha": "072f642",
+   "message": "Add scrollable bubble review, append dictation and search shrink, then connect the test service after startup"
+  },
   {
    "date": "2026-12-22",
    "repo": "thomastysong/thomastysong.github.io",
