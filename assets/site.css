@@ -321,3 +321,12 @@ th:last-child,td:last-child{text-align:right;padding-right:0}
   .prose h2{break-after:avoid}.pane,.card{break-inside:avoid}.pane{background:none;border:1px solid}
   .span.a,.span.e,.card.bad{color:var(--ink);border-color:var(--ink)}
 }
+
+.promo{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.promo a{display:inline-block;padding:.8rem 1.3rem;border:2px solid;font:700 1.25rem/1.2 "Sansita",sans-serif;text-decoration:none}
+.promo a:first-child{background:var(--ink);color:var(--page);border-color:var(--ink)}
+.promo a:hover{text-decoration:underline}
+.shots{max-width:56rem;margin:2.1rem 0 0}
+.shots>div{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.shots img{display:block;width:100%;height:auto;border:1px solid}
+.shots figcaption{font-size:1.1rem;line-height:1.4;color:var(--soft);margin-top:.7rem;max-width:44rem}
