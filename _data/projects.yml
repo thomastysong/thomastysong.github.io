@@ -5,6 +5,11 @@
   topic: ai-agents
   language: Go
   blurb: Watches the AI coding agents on your machines and sends what it finds wherever your logs already go. Early days, no release yet.
+- name: Just Talk
+  repo: thomastysong/justtalk
+  topic: architecture
+  language: Java
+  blurb: Dictation for Android that types into other apps. No account, no saved audio, and it can write but not read.
 - name: Strideform
   repo: thomastysong/strideform-android
   topic: architecture
